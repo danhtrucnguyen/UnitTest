@@ -1,0 +1,14 @@
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\bin\Debug\net9.0\TrueUnitTest.deps.json
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\bin\Debug\net9.0\TrueUnitTest.runtimeconfig.json
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\bin\Debug\net9.0\TrueUnitTest.dll
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\bin\Debug\net9.0\TrueUnitTest.pdb
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\obj\Debug\net9.0\TrueUnitTest.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\obj\Debug\net9.0\TrueUnitTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\obj\Debug\net9.0\TrueUnitTest.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\obj\Debug\net9.0\TrueUnitTest.AssemblyInfo.cs
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\obj\Debug\net9.0\TrueUnitTest.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\obj\Debug\net9.0\TrueUnitTest.dll
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\obj\Debug\net9.0\refint\TrueUnitTest.dll
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\obj\Debug\net9.0\TrueUnitTest.pdb
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\obj\Debug\net9.0\TrueUnitTest.genruntimeconfig.cache
+C:\Users\Admin\source\repos\UnitTest\TrueUnitTest\obj\Debug\net9.0\ref\TrueUnitTest.dll

@@ -1,0 +1,14 @@
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\bin\Debug\net9.0\ParametrizedExample.deps.json
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\bin\Debug\net9.0\ParametrizedExample.runtimeconfig.json
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\bin\Debug\net9.0\ParametrizedExample.dll
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\bin\Debug\net9.0\ParametrizedExample.pdb
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\obj\Debug\net9.0\ParametrizedExample.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\obj\Debug\net9.0\ParametrizedExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\obj\Debug\net9.0\ParametrizedExample.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\obj\Debug\net9.0\ParametrizedExample.AssemblyInfo.cs
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\obj\Debug\net9.0\ParametrizedExample.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\obj\Debug\net9.0\ParametrizedExample.dll
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\obj\Debug\net9.0\refint\ParametrizedExample.dll
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\obj\Debug\net9.0\ParametrizedExample.pdb
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\obj\Debug\net9.0\ParametrizedExample.genruntimeconfig.cache
+C:\Users\Admin\source\repos\UnitTest\ParametrizedExample\obj\Debug\net9.0\ref\ParametrizedExample.dll

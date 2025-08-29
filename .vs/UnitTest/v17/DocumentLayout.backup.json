@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9334139-4B96-4ACE-A354-143E63B348FC}|AAAExample\\AAAExample.csproj|c:\\users\\admin\\source\\repos\\unit_test\\aaaexample\\aaaexample.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E9334139-4B96-4ACE-A354-143E63B348FC}|AAAExample\\AAAExample.csproj|solutionrelative:aaaexample\\aaaexample.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9334139-4B96-4ACE-A354-143E63B348FC}|AAAExample\\AAAExample.csproj|c:\\users\\admin\\source\\repos\\unit_test\\aaaexample\\calculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9334139-4B96-4ACE-A354-143E63B348FC}|AAAExample\\AAAExample.csproj|solutionrelative:aaaexample\\calculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4D46FB0-2C65-4B01-9CC1-3C00E7EF3A05}|TrueUnitTest\\TrueUnitTest.csproj|c:\\users\\admin\\source\\repos\\unit_test\\trueunittest\\faketest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4D46FB0-2C65-4B01-9CC1-3C00E7EF3A05}|TrueUnitTest\\TrueUnitTest.csproj|solutionrelative:trueunittest\\faketest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4D46FB0-2C65-4B01-9CC1-3C00E7EF3A05}|TrueUnitTest\\TrueUnitTest.csproj|c:\\users\\admin\\source\\repos\\unit_test\\trueunittest\\stubtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4D46FB0-2C65-4B01-9CC1-3C00E7EF3A05}|TrueUnitTest\\TrueUnitTest.csproj|solutionrelative:trueunittest\\stubtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4D46FB0-2C65-4B01-9CC1-3C00E7EF3A05}|TrueUnitTest\\TrueUnitTest.csproj|c:\\users\\admin\\source\\repos\\unit_test\\trueunittest\\mocktest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4D46FB0-2C65-4B01-9CC1-3C00E7EF3A05}|TrueUnitTest\\TrueUnitTest.csproj|solutionrelative:trueunittest\\mocktest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7371FF82-F25F-4B25-94BF-DA10DE12C21F}|BDDExample\\BDDExample.csproj|c:\\users\\admin\\source\\repos\\unit_test\\bddexample\\orderservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7371FF82-F25F-4B25-94BF-DA10DE12C21F}|BDDExample\\BDDExample.csproj|solutionrelative:bddexample\\orderservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AAAExample.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\AAAExample\\AAAExample.csproj",
+              "RelativeDocumentMoniker": "AAAExample\\AAAExample.csproj",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\AAAExample\\AAAExample.csproj",
+              "RelativeToolTip": "AAAExample\\AAAExample.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-29T06:08:50.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\BDDExample\\OrderServiceTests.cs",
+              "RelativeDocumentMoniker": "BDDExample\\OrderServiceTests.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\BDDExample\\OrderServiceTests.cs",
+              "RelativeToolTip": "BDDExample\\OrderServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T04:52:43.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StubTest.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\TrueUnitTest\\StubTest.cs",
+              "RelativeDocumentMoniker": "TrueUnitTest\\StubTest.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\TrueUnitTest\\StubTest.cs",
+              "RelativeToolTip": "TrueUnitTest\\StubTest.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T04:51:33.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MockTest.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\TrueUnitTest\\MockTest.cs",
+              "RelativeDocumentMoniker": "TrueUnitTest\\MockTest.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\TrueUnitTest\\MockTest.cs",
+              "RelativeToolTip": "TrueUnitTest\\MockTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T04:51:28.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FakeTest.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\TrueUnitTest\\FakeTest.cs",
+              "RelativeDocumentMoniker": "TrueUnitTest\\FakeTest.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\TrueUnitTest\\FakeTest.cs",
+              "RelativeToolTip": "TrueUnitTest\\FakeTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T04:51:21.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CalculatorTests.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\AAAExample\\CalculatorTests.cs",
+              "RelativeDocumentMoniker": "AAAExample\\CalculatorTests.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Unit_Test\\AAAExample\\CalculatorTests.cs",
+              "RelativeToolTip": "AAAExample\\CalculatorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T04:49:19.725Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

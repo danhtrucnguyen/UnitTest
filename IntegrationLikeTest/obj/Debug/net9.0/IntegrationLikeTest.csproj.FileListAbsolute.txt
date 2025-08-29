@@ -1,0 +1,14 @@
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\bin\Debug\net9.0\IntegrationLikeTest.deps.json
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\bin\Debug\net9.0\IntegrationLikeTest.runtimeconfig.json
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\bin\Debug\net9.0\IntegrationLikeTest.dll
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\bin\Debug\net9.0\IntegrationLikeTest.pdb
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\obj\Debug\net9.0\IntegrationLikeTest.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\obj\Debug\net9.0\IntegrationLikeTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\obj\Debug\net9.0\IntegrationLikeTest.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\obj\Debug\net9.0\IntegrationLikeTest.AssemblyInfo.cs
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\obj\Debug\net9.0\IntegrationLikeTest.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\obj\Debug\net9.0\IntegrationLikeTest.dll
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\obj\Debug\net9.0\refint\IntegrationLikeTest.dll
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\obj\Debug\net9.0\IntegrationLikeTest.pdb
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\obj\Debug\net9.0\IntegrationLikeTest.genruntimeconfig.cache
+C:\Users\Admin\source\repos\UnitTest\IntegrationLikeTest\obj\Debug\net9.0\ref\IntegrationLikeTest.dll

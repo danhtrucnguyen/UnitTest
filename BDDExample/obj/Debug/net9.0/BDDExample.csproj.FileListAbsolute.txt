@@ -1,0 +1,14 @@
+C:\Users\Admin\source\repos\UnitTest\BDDExample\bin\Debug\net9.0\BDDExample.deps.json
+C:\Users\Admin\source\repos\UnitTest\BDDExample\bin\Debug\net9.0\BDDExample.runtimeconfig.json
+C:\Users\Admin\source\repos\UnitTest\BDDExample\bin\Debug\net9.0\BDDExample.dll
+C:\Users\Admin\source\repos\UnitTest\BDDExample\bin\Debug\net9.0\BDDExample.pdb
+C:\Users\Admin\source\repos\UnitTest\BDDExample\obj\Debug\net9.0\BDDExample.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\UnitTest\BDDExample\obj\Debug\net9.0\BDDExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\UnitTest\BDDExample\obj\Debug\net9.0\BDDExample.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\UnitTest\BDDExample\obj\Debug\net9.0\BDDExample.AssemblyInfo.cs
+C:\Users\Admin\source\repos\UnitTest\BDDExample\obj\Debug\net9.0\BDDExample.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\UnitTest\BDDExample\obj\Debug\net9.0\BDDExample.dll
+C:\Users\Admin\source\repos\UnitTest\BDDExample\obj\Debug\net9.0\refint\BDDExample.dll
+C:\Users\Admin\source\repos\UnitTest\BDDExample\obj\Debug\net9.0\BDDExample.pdb
+C:\Users\Admin\source\repos\UnitTest\BDDExample\obj\Debug\net9.0\BDDExample.genruntimeconfig.cache
+C:\Users\Admin\source\repos\UnitTest\BDDExample\obj\Debug\net9.0\ref\BDDExample.dll
